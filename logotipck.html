@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calvin Klein Logo</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    canvas {
+      background: white;
+      border: 1px solid #ddd;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="logoCanvas" width="90" height="100"></canvas>
+
+  <script>
+    // Simuliramo Q.registerImage, če Q ne obstaja
+    if (typeof Q === 'undefined') {
+      window.Q = {
+        registerImage: function(name, obj) {
+          // Ko se kliče registerImage, shranimo funkcijo za risanje
+          window.registeredImage = obj;
+        }
+      };
+    }
+
+    var SVGIcons = {
+      "CK_Calvin_Klein_logo.svg": {
+        draw: function(ctx) {
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.miterLimit = 4;
+          ctx.font = "15px ''";
+          ctx.font = "   15px ''";
+          ctx.scale(0.12987012987012986, 0.12987012987012986);
+          ctx.translate(0.09889836990532785, 0);
+          ctx.scale(0.30515848970388104, 0.30515848970388104);
+          ctx.translate(57.1125, 57.1125);
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(1067.5, -2.2737368e-13);
+          ctx.lineTo(1067.5, 1972.5);
+          ctx.lineTo(1177.5, 1972.5);
+          ctx.lineTo(1177.5, 1510);
+          ctx.lineTo(1237.5, 1446.25);
+          ctx.lineTo(1760, 1972.5);
+          ctx.lineTo(1903.75, 1972.5);
+          ctx.lineTo(1308.75, 1371.25);
+          ctx.lineTo(1781.25, 883.75);
+          ctx.lineTo(1640, 883.75);
+          ctx.lineTo(1177.5, 1361.25);
+          ctx.lineTo(1177.5, -2.2737368e-13);
+          ctx.lineTo(1067.5, -2.2737368e-13);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(285, 2131.25);
+          ctx.bezierCurveTo(285, 2131.25, 248.75, 2101.25, 202.5, 2101.25);
+          ctx.bezierCurveTo(202.5, 2101.25, 147.5, 2101.25, 108.75, 2141.25);
+          ctx.bezierCurveTo(108.75, 2141.25, 70, 2181.25, 70, 2236.25);
+          ctx.bezierCurveTo(70, 2236.25, 70, 2291.25, 108.75, 2331.25);
+          ctx.bezierCurveTo(108.75, 2331.25, 147.5, 2370, 202.5, 2370);
+          ctx.bezierCurveTo(202.5, 2370, 248.75, 2370, 285, 2341.25);
+          ctx.lineTo(302.5, 2358.75);
+          ctx.bezierCurveTo(302.5, 2358.75, 258.75, 2395, 202.5, 2395);
+          ctx.bezierCurveTo(202.5, 2395, 137.5, 2395, 91.25, 2347.5);
+          ctx.bezierCurveTo(91.25, 2347.5, 45, 2301.25, 45, 2236.25);
+          ctx.bezierCurveTo(45, 2236.25, 45, 2171.25, 91.25, 2125);
+          ctx.bezierCurveTo(91.25, 2125, 137.5, 2077.5, 202.5, 2077.5);
+          ctx.bezierCurveTo(202.5, 2077.5, 258.75, 2077.5, 302.5, 2112.5);
+          ctx.lineTo(285, 2131.25);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(411.25, 2190);
+          ctx.bezierCurveTo(368.75, 2190, 338.75, 2220, 338.75, 2220);
+          ctx.bezierCurveTo(308.75, 2250, 308.75, 2292.5, 308.75, 2292.5);
+          ctx.bezierCurveTo(308.75, 2335, 338.75, 2365, 338.75, 2365);
+          ctx.bezierCurveTo(368.75, 2395, 411.25, 2395, 411.25, 2395);
+          ctx.bezierCurveTo(460, 2395, 492.5, 2353.75, 492.5, 2353.75);
+          ctx.lineTo(492.5, 2390);
+          ctx.lineTo(515, 2390);
+          ctx.lineTo(515, 2196.25);
+          ctx.lineTo(492.5, 2196.25);
+          ctx.lineTo(492.5, 2230);
+          ctx.bezierCurveTo(461.25, 2190, 411.25, 2190, 411.25, 2190);
+          ctx.closePath();
+          ctx.moveTo(411.25, 2212.5);
+          ctx.bezierCurveTo(443.75, 2212.5, 467.5, 2235, 467.5, 2235);
+          ctx.bezierCurveTo(491.25, 2258.75, 491.25, 2292.5, 491.25, 2292.5);
+          ctx.bezierCurveTo(491.25, 2325, 467.5, 2348.75, 467.5, 2348.75);
+          ctx.bezierCurveTo(443.75, 2372.5, 411.25, 2372.5, 411.25, 2372.5);
+          ctx.bezierCurveTo(377.5, 2372.5, 355, 2348.75, 355, 2348.75);
+          ctx.bezierCurveTo(331.25, 2325, 331.25, 2292.5, 331.25, 2292.5);
+          ctx.bezierCurveTo(331.25, 2258.75, 355, 2235, 355, 2235);
+          ctx.bezierCurveTo(377.5, 2212.5, 411.25, 2212.5, 411.25, 2212.5);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(837.5, 2107.5);
+          ctx.bezierCurveTo(837.5, 2107.5, 823.75, 2107.5, 823.75, 2093.75);
+          ctx.bezierCurveTo(823.75, 2093.75, 823.75, 2078.75, 837.5, 2078.75);
+          ctx.bezierCurveTo(837.5, 2078.75, 852.5, 2078.75, 852.5, 2093.75);
+          ctx.bezierCurveTo(852.5, 2093.75, 852.5, 2107.5, 837.5, 2107.5);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(582.5, 2078.75);
+          ctx.lineTo(582.5, 2390);
+          ctx.lineTo(558.75, 2390);
+          ctx.lineTo(558.75, 2078.75);
+          ctx.lineTo(582.5, 2078.75);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(701.25, 2347.5);
+          ctx.lineTo(770, 2196.25);
+          ctx.lineTo(795, 2196.25);
+          ctx.lineTo(701.25, 2402.5);
+          ctx.lineTo(605, 2196.25);
+          ctx.lineTo(631.25, 2196.25);
+          ctx.lineTo(701.25, 2347.5);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(913.75, 2215);
+          ctx.bezierCurveTo(913.75, 2215, 932.5, 2190, 968.75, 2190);
+          ctx.bezierCurveTo(968.75, 2190, 1001.25, 2190, 1023.75, 2212.5);
+          ctx.bezierCurveTo(1023.75, 2212.5, 1046.25, 2235, 1046.25, 2267.5);
+          ctx.lineTo(1046.25, 2390);
+          ctx.lineTo(1023.75, 2390);
+          ctx.lineTo(1023.75, 2267.5);
+          ctx.bezierCurveTo(1023.75, 2267.5, 1023.75, 2243.75, 1007.5, 2227.5);
+          ctx.bezierCurveTo(1007.5, 2227.5, 992.5, 2211.25, 968.75, 2211.25);
+          ctx.bezierCurveTo(968.75, 2211.25, 946.25, 2211.25, 930, 2226.25);
+          ctx.bezierCurveTo(930, 2226.25, 913.75, 2242.5, 913.75, 2267.5);
+          ctx.lineTo(913.75, 2390);
+          ctx.lineTo(891.25, 2390);
+          ctx.lineTo(891.25, 2196.25);
+          ctx.lineTo(913.75, 2196.25);
+          ctx.lineTo(913.75, 2215);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(848.75, 2196.25);
+          ctx.lineTo(848.75, 2390);
+          ctx.lineTo(826.25, 2390);
+          ctx.lineTo(826.25, 2196.25);
+          ctx.lineTo(848.75, 2196.25);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(1345, 2080);
+          ctx.lineTo(1221.25, 2213.75);
+          ctx.lineTo(1343.75, 2390);
+          ctx.lineTo(1315, 2390);
+          ctx.lineTo(1205, 2231.25);
+          ctx.lineTo(1182.5, 2255);
+          ctx.lineTo(1182.5, 2390);
+          ctx.lineTo(1160, 2390);
+          ctx.lineTo(1160, 2078.75);
+          ctx.lineTo(1182.5, 2078.75);
+          ctx.lineTo(1182.5, 2220);
+          ctx.lineTo(1312.5, 2080);
+          ctx.lineTo(1345, 2080);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(1402.5, 2078.75);
+          ctx.lineTo(1402.5, 2390);
+          ctx.lineTo(1378.75, 2390);
+          ctx.lineTo(1378.75, 2078.75);
+          ctx.lineTo(1402.5, 2078.75);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(1541.25, 2190);
+          ctx.bezierCurveTo(1498.75, 2190, 1468.75, 2220, 1468.75, 2220);
+          ctx.bezierCurveTo(1440, 2248.75, 1440, 2292.5, 1440, 2292.5);
+          ctx.bezierCurveTo(1440, 2335, 1468.75, 2363.75, 1468.75, 2363.75);
+          ctx.bezierCurveTo(1498.75, 2393.75, 1541.25, 2393.75, 1541.25, 2393.75);
+          ctx.bezierCurveTo(1606.25, 2393.75, 1633.75, 2336.25, 1633.75, 2336.25);
+          ctx.lineTo(1613.75, 2327.5);
+          ctx.bezierCurveTo(1591.25, 2371.25, 1541.25, 2371.25, 1541.25, 2371.25);
+          ctx.bezierCurveTo(1508.75, 2371.25, 1486.25, 2348.75, 1486.25, 2348.75);
+          ctx.bezierCurveTo(1462.5, 2326.25, 1462.5, 2293.75, 1462.5, 2293.75);
+          ctx.lineTo(1643.75, 2293.75);
+          ctx.lineTo(1643.75, 2292.5);
+          ctx.bezierCurveTo(1643.75, 2248.75, 1613.75, 2220, 1613.75, 2220);
+          ctx.bezierCurveTo(1583.75, 2190, 1541.25, 2190, 1541.25, 2190);
+          ctx.closePath();
+          ctx.moveTo(1541.25, 2211.25);
+          ctx.bezierCurveTo(1568.75, 2211.25, 1590, 2228.75, 1590, 2228.75);
+          ctx.bezierCurveTo(1611.25, 2245, 1618.75, 2270, 1618.75, 2270);
+          ctx.lineTo(1465, 2270);
+          ctx.bezierCurveTo(1472.5, 2245, 1492.5, 2228.75, 1492.5, 2228.75);
+          ctx.bezierCurveTo(1515, 2211.25, 1541.25, 2211.25, 1541.25, 2211.25);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(1678.75, 2093.75);
+          ctx.bezierCurveTo(1678.75, 2093.75, 1678.75, 2078.75, 1692.5, 2078.75);
+          ctx.bezierCurveTo(1692.5, 2078.75, 1706.25, 2078.75, 1706.25, 2093.75);
+          ctx.bezierCurveTo(1706.25, 2093.75, 1706.25, 2107.5, 1692.5, 2107.5);
+          ctx.bezierCurveTo(1692.5, 2107.5, 1678.75, 2107.5, 1678.75, 2093.75);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(1771.25, 2196.25);
+          ctx.lineTo(1771.25, 2215);
+          ctx.bezierCurveTo(1771.25, 2215, 1788.75, 2190, 1826.25, 2190);
+          ctx.bezierCurveTo(1826.25, 2190, 1858.75, 2190, 1881.25, 2212.5);
+          ctx.bezierCurveTo(1881.25, 2212.5, 1903.75, 2235, 1903.75, 2267.5);
+          ctx.lineTo(1903.75, 2390);
+          ctx.lineTo(1880, 2390);
+          ctx.lineTo(1880, 2267.5);
+          ctx.bezierCurveTo(1880, 2267.5, 1880, 2243.75, 1865, 2227.5);
+          ctx.bezierCurveTo(1865, 2227.5, 1848.75, 2211.25, 1826.25, 2211.25);
+          ctx.bezierCurveTo(1826.25, 2211.25, 1802.5, 2211.25, 1787.5, 2226.25);
+          ctx.bezierCurveTo(1787.5, 2226.25, 1771.25, 2242.5, 1771.25, 2267.5);
+          ctx.lineTo(1771.25, 2390);
+          ctx.lineTo(1747.5, 2390);
+          ctx.lineTo(1747.5, 2196.25);
+          ctx.lineTo(1771.25, 2196.25);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(1703.75, 2196.25);
+          ctx.lineTo(1703.75, 2390);
+          ctx.lineTo(1681.25, 2390);
+          ctx.lineTo(1681.25, 2196.25);
+          ctx.lineTo(1703.75, 2196.25);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = "rgba(0,0,0,0)";
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = "4";
+          ctx.font = "   15px ''";
+          ctx.beginPath();
+          ctx.moveTo(156.25, 1032.5);
+          ctx.bezierCurveTo(156.25, 1032.5, 0, 1192.5, 0, 1423.75);
+          ctx.bezierCurveTo(0, 1423.75, 0, 1658.75, 155, 1818.75);
+          ctx.bezierCurveTo(155, 1818.75, 310, 1980, 545, 1980);
+          ctx.bezierCurveTo(545, 1980, 762.5, 1980, 930, 1833.75);
+          ctx.lineTo(860, 1763.75);
+          ctx.bezierCurveTo(860, 1763.75, 717.5, 1883.75, 540, 1883.75);
+          ctx.bezierCurveTo(540, 1883.75, 356.25, 1883.75, 227.5, 1745);
+          ctx.bezierCurveTo(227.5, 1745, 103.75, 1608.75, 103.75, 1423.75);
+          ctx.bezierCurveTo(103.75, 1423.75, 103.75, 1240, 228.75, 1106.25);
+          ctx.bezierCurveTo(228.75, 1106.25, 357.5, 968.75, 542.5, 968.75);
+          ctx.bezierCurveTo(542.5, 968.75, 715, 968.75, 850, 1078.75);
+          ctx.lineTo(916.25, 1010);
+          ctx.lineTo(916.25, 1003.75);
+          ctx.bezierCurveTo(916.25, 1003.75, 762.5, 872.5, 547.5, 872.5);
+          ctx.bezierCurveTo(547.5, 872.5, 313.75, 872.5, 156.25, 1032.5);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+          ctx.restore();
+        }
+      }
+    };
+
+    // Registriramo sliko
+    for (var name in SVGIcons) {
+      Q.registerImage(name, SVGIcons[name]);
+    }
+
+    // Narišemo logo na canvas
+    window.onload = function () {
+      var canvas = document.getElementById('logoCanvas');
+      var ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (window.registeredImage && typeof window.registeredImage.draw === 'function') {
+        window.registeredImage.draw(ctx);
+      }
+    };
+  </script>
+</body>
+</html>
